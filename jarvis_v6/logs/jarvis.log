@@ -1,0 +1,23 @@
+[14:06:28] [INFO] [jarvis] J.A.R.V.I.S. v6.0 inicializando...
+[14:06:28] [INFO] [jarvis.scheduler] ⏰ Scheduler iniciado com 3 rotina(s).
+[14:06:28] [INFO] [jarvis.gamer] 🎮 Detecção automática de jogos iniciada.
+[14:06:28] [INFO] [jarvis.gamer] 🎮 Modo gamer ATIVADO
+[14:06:28] [INFO] [jarvis.voice_engine] TTS backend: pyttsx3
+[14:07:24] [INFO] [jarvis] J.A.R.V.I.S. v6.0 inicializando...
+[14:07:24] [INFO] [jarvis.scheduler] ⏰ Scheduler iniciado com 3 rotina(s).
+[14:07:24] [INFO] [jarvis.gamer] 🎮 Detecção automática de jogos iniciada.
+[14:07:24] [INFO] [jarvis.gamer] 🎮 Modo gamer ATIVADO
+[14:07:24] [INFO] [jarvis.voice_engine] TTS backend: pyttsx3
+[14:08:13] [ERROR] [jarvis.voice_engine] pyttsx3 falhou: run loop already started
+[14:08:18] [ERROR] [jarvis.voice_engine] pyttsx3 falhou: run loop already started
+[14:08:23] [ERROR] [jarvis.voice_engine] pyttsx3 falhou: run loop already started
+[14:08:26] [ERROR] [jarvis.voice_engine] pyttsx3 falhou: run loop already started
+[14:08:36] [ERROR] [jarvis.voice_engine] pyttsx3 falhou: run loop already started
+[17:15:08] [INFO] [jarvis] J.A.R.V.I.S. v7.0 inicializando...
+[17:15:08] [INFO] [jarvis.scheduler] ⏰ Scheduler iniciado com 3 rotina(s).
+[17:15:08] [INFO] [jarvis.gamer] 🎮 Detecção automática de jogos iniciada.
+[17:15:08] [INFO] [jarvis.gamer] 🎮 Modo gamer ATIVADO
+[17:15:08] [INFO] [jarvis.voice_engine] TTS backend: OpenAI
+[17:15:37] [INFO] [jarvis.browser] Chrome abriu: https://youtube.com
+[17:16:29] [INFO] [jarvis.browser] Chrome abriu: https://www.google.com/search?q=felipe+neto
+[17:16:48] [INFO] [jarvis.browser] Chrome abriu: https://www.youtube.com/results?search_query=felipe+neto

@@ -1,0 +1,13 @@
+openai>=1.0.0
+SpeechRecognition
+PyAudio
+pywebview
+python-dotenv
+pyautogui
+psutil
+requests
+pillow
+pyperclip
+gitpython
+pyyaml
+pyttsx3

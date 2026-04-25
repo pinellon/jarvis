@@ -1,0 +1,147 @@
+# ═══════════════════════════════════════════════════════════
+#  J.A.R.V.I.S. v5.0 — Configuração Central
+# ═══════════════════════════════════════════════════════════
+
+# ── IA / API ──────────────────────────────────────────────
+ai:
+  model: "gpt-4o-mini"
+  model_vision: "gpt-4o"
+  model_tts: "tts-1"
+  tts_voice: "onyx"         # onyx = voz masculina profunda
+  max_tokens: 500
+  temperature: 0.5
+  history_limit: 20         # mensagens do histórico no prompt
+
+# ── Voz ───────────────────────────────────────────────────
+voice:
+  wake_words:
+    - "jarvis"
+    - "j.a.r.v.i.s"
+    - "jarvs"
+    - "jarvi"
+    - "járvis"
+  language: "pt-BR"
+  energy_threshold: 300
+  pause_threshold: 0.8
+  conversation_timeout: 30  # segundos no modo conversa
+  tts_max_chars: 500
+
+# ── Segurança / Confirmações ──────────────────────────────
+security:
+  confirm_destructive: true         # confirmar antes de matar processos
+  confirm_git_push: false           # confirmar antes de push
+  confirm_profile_switch: false     # confirmar troca de perfil
+  sensitive_commands:
+    - "formatar"
+    - "deletar tudo"
+    - "rm -rf"
+    - "drop table"
+
+# ── Monitor do Sistema ────────────────────────────────────
+monitor:
+  interval_seconds: 30
+  cpu_alert_threshold: 85
+  ram_alert_threshold: 90
+  disk_alert_threshold: 95
+
+# ── Painel / Interface ────────────────────────────────────
+ui:
+  width: 1400
+  height: 860
+  min_width: 1000
+  min_height: 650
+  theme: "dark"             # dark | light
+  log_max_entries: 300
+  event_max_entries: 100
+
+# ── Agenda / Rotinas ──────────────────────────────────────
+scheduler:
+  enabled: true
+  routines:
+    - name: "Bom dia"
+      time: "08:00"
+      days: ["mon", "tue", "wed", "thu", "fri"]
+      action: "speak"
+      args: "Bom dia, senhor. Sistemas online."
+
+    - name: "Check sistema"
+      time: "12:00"
+      days: ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+      action: "system_status"
+
+    - name: "Lembrete final do dia"
+      time: "18:00"
+      days: ["mon", "tue", "wed", "thu", "fri"]
+      action: "speak"
+      args: "Fim do expediente. Deseja fazer commit do trabalho de hoje?"
+
+# ── Plugins ───────────────────────────────────────────────
+plugins:
+  enabled:
+    - "automation"
+    - "memory"
+    - "voice"
+    - "scheduler"
+    - "agent"
+  disabled: []
+
+# ── Integração WhatsApp/Telegram ─────────────────────────
+messaging:
+  whatsapp:
+    enabled: false          # requer whatsapp-web.js em Node
+    phone: ""               # número do bot (sem +)
+  telegram:
+    enabled: false
+    token: ""               # BOT_TOKEN do @BotFather
+    allowed_users: []       # lista de user_ids autorizados
+
+# ── Modo Gamer ────────────────────────────────────────────
+gamer_mode:
+  auto_detect: true         # detecta jogos rodando
+  known_games:
+    - "LeagueClient"
+    - "VALORANT"
+    - "csgo"
+    - "cs2"
+    - "RocketLeague"
+    - "Minecraft"
+    - "steam"
+    - "EpicGamesLauncher"
+    - "Fortnite"
+  on_activate:
+    close: ["chrome", "vscode", "telegram"]
+    speak: "Modo gamer ativado. Boa sorte."
+  on_deactivate:
+    speak: "Jogo encerrado. Bem-vindo de volta."
+
+# ── Auto-update ───────────────────────────────────────────
+updater:
+  enabled: true
+  check_on_startup: true
+  github_repo: ""           # ex: "usuario/jarvis"
+  branch: "main"
+
+# ── Logs ──────────────────────────────────────────────────
+logging:
+  level: "INFO"             # DEBUG | INFO | WARNING | ERROR
+  file_enabled: true
+  file_path: "logs/jarvis.log"
+  max_file_mb: 10
+  backup_count: 3
+
+# ── Obsidian ──────────────────────────────────────────────────
+obsidian:
+  vault_path: ""           # deixe vazio para detecção automática
+  # Caminhos comuns: ~/Obsidian, ~/Documents/Obsidian
+
+# ── Sistema de permissões ─────────────────────────────────────
+security:
+  auto_confirm_max: "medium"   # até MEDIUM roda sem confirmar
+  confirm_destructive: true
+  confirm_git_push: true
+  confirm_profile_switch: false
+  sensitive_commands:
+    - "formatar"
+    - "deletar tudo"
+    - "rm -rf"
+    - "drop table"
